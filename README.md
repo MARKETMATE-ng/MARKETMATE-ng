@@ -60,24 +60,19 @@ Marketmate is built by a growing team of developers working across different are
 
 ### Backend
 
-**Oluwatoyin** — Backend Engineering
+**Oluwatoyin** — Technical team lead (backend, mobile and frontend)
 [@toyin2022](https://github.com/toyin2022)
 
-Responsible for backend development, APIs, business logic, databases, architecture, and platform infrastructure.
+Responsible for backend, mobile and web development, APIs, business logic, databases, architecture, and platform infrastructure.
 
 ### Mobile
 
-**Truthgod** — Mobile Engineering
+**Truthgod** — Mobile dev
 
-**Shefiq** — Mobile Engineering
+**Shefiq** — Mobile dev
 
 Responsible for building and maintaining the Marketmate mobile application using Flutter and Dart.
 
-### Frontend
-
-**Joshua** — Frontend Engineering
-
-Responsible for building and maintaining Marketmate's web experiences using React.
 
 ---
 
